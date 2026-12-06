@@ -1,12 +1,9 @@
-"""Defines and validates an individual expense."""
-
 from datetime import date as Date
 from decimal import Decimal, InvalidOperation
 from uuid import uuid4
 
 
 class Expense:
-    """One spending record, including its unique ID."""
 
     def __init__(self, amount, category, date, description, id=""):
         self.amount = amount
@@ -15,7 +12,6 @@ class Expense:
         self.description = description
         self.id = id
 
-        # Decimal keeps money calculations accurate to two decimal places.
         try:
             self.amount = Decimal(str(self.amount)).quantize(Decimal('0.01'))
         except (InvalidOperation, ValueError) as exc:
