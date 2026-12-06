@@ -1,12 +1,9 @@
-"""Calculates spending summaries and creates reports."""
-
 import csv
 from decimal import Decimal
 from pathlib import Path
 
 
 def summary(expenses):
-    # Add up expenses in each category using a regular dictionary.
     category_totals = {}
     total = Decimal('0.00')
     for expense in expenses:
