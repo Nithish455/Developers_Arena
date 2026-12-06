@@ -1,5 +1,3 @@
-"""Connects the menu options to the application features."""
-
 from pathlib import Path
 from .expense import Expense
 from .file_manager import load_expenses, save_expenses, backup, restore
