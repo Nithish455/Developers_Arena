@@ -1,5 +1,3 @@
-"""Reads, saves and backs up expense records."""
-
 import csv
 import shutil
 from pathlib import Path
