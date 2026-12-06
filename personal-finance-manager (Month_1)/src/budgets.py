@@ -1,5 +1,3 @@
-"""Reads and saves monthly spending limits."""
-
 import csv
 from decimal import Decimal
 from pathlib import Path
