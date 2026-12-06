@@ -1,5 +1,3 @@
-"""Asks for input until the user enters a valid value."""
-
 from datetime import date
 from decimal import Decimal, InvalidOperation
 
