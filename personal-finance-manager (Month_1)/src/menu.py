@@ -1,5 +1,3 @@
-"""Connects the menu options to the application features."""
-
 from pathlib import Path
 from .expense import Expense
 from .file_manager import load_expenses, save_expenses, backup, restore
@@ -126,7 +124,6 @@ class FinanceApp:
         print(f'Backup created: {path}')
 
     def run(self):
-        # Each menu number is connected to a method of this class.
         actions = {
             '1': self.add,
             '2': self.show_expenses,
