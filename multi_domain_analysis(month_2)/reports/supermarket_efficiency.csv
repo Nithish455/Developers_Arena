@@ -1,0 +1,3 @@
+Method,Best time per run (ms)
+Python row loop,17.4263599968981
+Pandas vectorised,0.3082400013227016
