@@ -1,0 +1,32 @@
+test_covid_missing_and_revisions_preserved (test_portfolio.DatasetChecks.test_covid_missing_and_revisions_preserved) ... ok
+test_house_price_totals_and_grouping (test_portfolio.DatasetChecks.test_house_price_totals_and_grouping) ... ok
+test_social_engagement_reconciliation (test_portfolio.DatasetChecks.test_social_engagement_reconciliation) ... ok
+test_weather_coverage_and_thresholds (test_portfolio.DatasetChecks.test_weather_coverage_and_thresholds) ... ok
+test_duplicates_invalid_and_conflicts (test_portfolio.ValidationTests.test_duplicates_invalid_and_conflicts) ... ok
+test_optional_missing_and_negative_revision (test_portfolio.ValidationTests.test_optional_missing_and_negative_revision) ... ok
+test_schema_validation (test_portfolio.ValidationTests.test_schema_validation) ... ok
+test_summary_mean_and_median (test_portfolio.ValidationTests.test_summary_mean_and_median) ... ok
+test_aggregation_reconciliation (test_sales_analysis.SalesAnalysisTests.test_aggregation_reconciliation) ... ok
+test_conflicting_invoice_id (test_sales_analysis.SalesAnalysisTests.test_conflicting_invoice_id) ... ok
+test_dataset_integrity (test_sales_analysis.SalesAnalysisTests.test_dataset_integrity) ... ok
+test_exact_duplicate (test_sales_analysis.SalesAnalysisTests.test_exact_duplicate) ... ok
+test_invalid_values (test_sales_analysis.SalesAnalysisTests.test_invalid_values) ... ok
+test_membership_statistics (test_sales_analysis.SalesAnalysisTests.test_membership_statistics) ... ok
+test_missing_schema (test_sales_analysis.SalesAnalysisTests.test_missing_schema) ... ok
+test_preserved_totals_and_flags (test_sales_analysis.SalesAnalysisTests.test_preserved_totals_and_flags) ... ok
+test_quality_table (test_sales_analysis.SalesAnalysisTests.test_quality_table) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.055s
+
+OK
+covid_analysis_dashboard.html: all group and metric selections render successfully (mock DOM and canvas).
+house_prices_dashboard.html: all group and metric selections render successfully (mock DOM and canvas).
+indian_weather_dashboard.html: all group and metric selections render successfully (mock DOM and canvas).
+social_media_dashboard.html: all group and metric selections render successfully (mock DOM and canvas).
+
+Dashboard: supermarket filter, combined filters, grouped bars and reset were tested in a previous run using mocked DOM and canvas. Actual browser visual QA was not performed.
+
+Notebook execution evidence: all five notebooks executed in sequential code-cell order using Python, with output capture. Counts: supermarket 13, house prices 8, Indian weather 8, COVID-19 7, social media 7. No execution errors. Actual Jupyter UI unavailable in preparation environment; re-run on your own computer.
+
+Reports: all 5 PDFs generated and rendered for visual inspection. The supermarket report is 4 pages; each of the other reports is 2 pages.
